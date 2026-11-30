@@ -2,6 +2,8 @@
 
 A lightweight WebAR prototype for previewing and placing a 3D model in the real world. It uses Three.js and WebXR hit testing where supported, with a browser-based 3D preview and an Apple AR Quick Look option as the fallback.
 
+**Live demo:** [aroma-ar-prototype.vercel.app](https://aroma-ar-prototype.vercel.app/)
+
 ## Features
 
 - Detects WebXR immersive AR and hit-test support before starting the AR experience.
